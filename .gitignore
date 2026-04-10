@@ -6,7 +6,7 @@ dist
 coverage
 npm-debug.log
 package-lock.json
-/.idea
+.idea
 build
 public/images/services/*/original
 public/images/services/*/webp
