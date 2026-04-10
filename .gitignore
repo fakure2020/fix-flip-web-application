@@ -1,0 +1,13 @@
+node_modules
+dist
+.env
+.DS_Store
+.vscode
+coverage
+npm-debug.log
+package-lock.json
+/.idea
+build
+public/images/services/*/original
+public/images/services/*/webp
+public/images/services/*/thumbs

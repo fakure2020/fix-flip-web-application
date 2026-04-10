@@ -1,0 +1,48 @@
+// filepath: /Users/newusername/Downloads/FIx-flip-web/smart-fix-flip-website-1/src/styles/services.css
+.svc-grid {
+  display: grid;
+  gap: 1rem;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  padding: 1rem;
+}
+
+.svc-card {
+  background: #fff;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  transition: transform .12s ease, box-shadow .12s ease;
+}
+.svc-card:hover { transform: translateY(-4px); box-shadow: 0 6px 18px rgba(0,0,0,0.12); }
+
+.svc-img {
+  width: 100%;
+  height: 160px;
+  object-fit: cover;
+  background: #f6f6f6;
+}
+
+.svc-body {
+  padding: 0.75rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.svc-cta {
+  margin-top: auto;
+  background: #0b73ff;
+  color: white;
+  border: none;
+  padding: 0.5rem;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.svc-price {
+  font-weight: 600;
+  color: #333;
+}

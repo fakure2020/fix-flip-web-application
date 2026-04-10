@@ -1,0 +1,10 @@
+:root {
+    --primary-color: #4CAF50; /* Green */
+    --secondary-color: #FF9800; /* Orange */
+    --text-color: #333333; /* Dark Gray */
+    --background-color: #FFFFFF; /* White */
+    --header-height: 60px;
+    --footer-height: 50px;
+    --border-radius: 5px;
+    --box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
